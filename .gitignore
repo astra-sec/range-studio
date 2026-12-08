@@ -11,7 +11,7 @@ dist/
 # Note: frontend/dist/ is excluded from git, but package.sh requires and bundles
 # pre-built frontend/dist/ assets for customer delivery.
 frontend/node_modules/
-frontend/dist/
+# frontend/dist/ is intentionally tracked for zero-Node git-clone quick start
 frontend/.vite/
 
 # Python caches
