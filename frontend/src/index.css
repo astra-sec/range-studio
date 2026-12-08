@@ -1,0 +1,414 @@
+@import "tailwindcss";
+@import "@xterm/xterm/css/xterm.css";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html.light {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #060a14;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+
+  html.light body {
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b1120;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+
+  html.light ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  html.light ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+  }
+  html.light ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+/* Markdown prose styles for range instructions */
+.md-prose {
+  color: #cbd5e1;
+  line-height: 1.7;
+  font-size: 0.925rem;
+}
+.md-prose h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f8fafc;
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #1e293b;
+}
+.md-prose h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #f1f5f9;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.md-prose h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+.md-prose p {
+  margin-bottom: 0.75rem;
+}
+.md-prose ul,
+.md-prose ol {
+  margin-bottom: 0.75rem;
+  padding-left: 1.4rem;
+}
+.md-prose ul {
+  list-style-type: disc;
+}
+.md-prose ol {
+  list-style-type: decimal;
+}
+.md-prose li {
+  margin-bottom: 0.25rem;
+}
+.md-prose code {
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
+  color: #22d3ee;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+.md-prose pre {
+  background-color: #090e1a;
+  border: 1px solid #1e293b;
+  border-radius: 0.5rem;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  margin-bottom: 0.9rem;
+}
+.md-prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #e2e8f0;
+  font-size: 0.82rem;
+}
+.md-prose blockquote {
+  border-left: 3px solid #06b6d4;
+  background-color: rgba(6, 182, 212, 0.06);
+  padding: 0.5rem 0.85rem;
+  margin-bottom: 0.75rem;
+  color: #94a3b8;
+  border-radius: 0 0.35rem 0.35rem 0;
+}
+.md-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+.md-prose th,
+.md-prose td {
+  border: 1px solid #1e293b;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+.md-prose th {
+  background-color: #0f172a;
+  color: #f1f5f9;
+  font-weight: 600;
+}
+.md-prose a {
+  color: #22d3ee;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.md-prose hr {
+  border-color: #1e293b;
+  margin: 1rem 0;
+}
+
+/* ==========================================================================
+   Light Theme Overrides (html.light)
+   Clean, high-contrast enterprise security console palette
+   ========================================================================== */
+html.light .bg-\[\#060a14\] {
+  background-color: #f8fafc !important;
+}
+html.light .bg-\[\#0a0f1d\] {
+  background-color: #ffffff !important;
+  box-shadow: 1px 0 0 0 #e2e8f0;
+}
+html.light .bg-\[\#0b1120\] {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+html.light .hover\:bg-\[\#0e1629\]:hover {
+  background-color: #f8fafc !important;
+}
+html.light .bg-\[\#080d19\] {
+  background-color: #ffffff !important;
+}
+html.light .bg-\[\#070b14\]:not(.terminal-dark-surface) {
+  background-color: #f8fafc !important;
+}
+/* Keep WebTerminal (xterm.js) classic dark background with crisp light border */
+html.light .terminal-dark-surface {
+  background-color: #070b14 !important;
+  border-top: 1px solid #cbd5e1;
+}
+
+/* Slate surface hierarchy in light mode */
+html.light .bg-slate-950,
+html.light .bg-slate-950\/95,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/80,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60,
+html.light .bg-slate-950\/50 {
+  background-color: #f1f5f9 !important;
+}
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/70,
+html.light .bg-slate-900\/60 {
+  background-color: #f8fafc !important;
+}
+html.light .bg-slate-800,
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/70 {
+  background-color: #e2e8f0 !important;
+}
+html.light .hover\:bg-slate-800:hover,
+html.light .hover\:bg-slate-800\/80:hover,
+html.light .hover\:bg-slate-800\/60:hover,
+html.light .hover\:bg-slate-800\/50:hover,
+html.light .hover\:bg-slate-800\/35:hover {
+  background-color: #eef2f7 !important;
+}
+html.light .hover\:bg-slate-700:hover {
+  background-color: #cbd5e1 !important;
+}
+
+/* Borders */
+html.light .border-slate-800,
+html.light .border-slate-800\/90,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/70 {
+  border-color: #e2e8f0 !important;
+}
+html.light .border-slate-700,
+html.light .border-slate-700\/80,
+html.light .border-slate-700\/60,
+html.light .border-slate-600 {
+  border-color: #cbd5e1 !important;
+}
+html.light .divide-slate-800\/80 > :not([hidden]) ~ :not([hidden]),
+html.light .divide-slate-800\/70 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2e8f0 !important;
+}
+
+/* Typography */
+html.light .text-slate-50,
+html.light .text-slate-100 {
+  color: #0f172a !important;
+}
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
+html.light .text-slate-500 {
+  color: #64748b !important;
+}
+html.light .hover\:text-slate-100:hover,
+html.light .hover\:text-slate-200:hover,
+html.light .hover\:text-white:hover {
+  color: #0f172a !important;
+}
+html.light .placeholder\:text-slate-500::placeholder,
+html.light .placeholder\:text-slate-600::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* High-contrast semantic accent text on light backgrounds */
+html.light .text-cyan-100,
+html.light .text-cyan-200,
+html.light .text-cyan-300 {
+  color: #0e7490 !important;
+}
+html.light .text-cyan-400,
+html.light .text-cyan-400\/85,
+html.light .text-cyan-400\/80 {
+  color: #0891b2 !important;
+}
+html.light .hover\:text-cyan-300:hover,
+html.light .hover\:text-cyan-200:hover,
+html.light .group:hover .group-hover\:text-cyan-200 {
+  color: #0e7490 !important;
+}
+html.light .text-indigo-100,
+html.light .text-indigo-200,
+html.light .text-indigo-300 {
+  color: #4338ca !important;
+}
+html.light .text-indigo-400 {
+  color: #4f46e5 !important;
+}
+html.light .text-emerald-300,
+html.light .text-emerald-400 {
+  color: #047857 !important;
+}
+html.light .text-amber-100,
+html.light .text-amber-200,
+html.light .text-amber-200\/80,
+html.light .text-amber-300,
+html.light .text-amber-300\/90 {
+  color: #b45309 !important;
+}
+html.light .text-amber-400 {
+  color: #d97706 !important;
+}
+html.light .text-rose-200,
+html.light .text-rose-300 {
+  color: #be123c !important;
+}
+html.light .text-rose-400 {
+  color: #e11d48 !important;
+}
+html.light .text-violet-300 {
+  color: #6d28d9 !important;
+}
+
+/* Tinted semantic surfaces in light mode */
+html.light .bg-cyan-500\/8,
+html.light .bg-cyan-500\/10,
+html.light .bg-cyan-500\/15,
+html.light .bg-cyan-500\/20,
+html.light .bg-cyan-500\/25 {
+  background-color: rgba(6, 182, 212, 0.1) !important;
+}
+html.light .bg-indigo-500\/5,
+html.light .bg-indigo-500\/8,
+html.light .bg-indigo-500\/10,
+html.light .bg-indigo-500\/15 {
+  background-color: rgba(99, 102, 241, 0.09) !important;
+}
+html.light .bg-emerald-500\/8,
+html.light .bg-emerald-500\/10,
+html.light .bg-emerald-500\/15,
+html.light .bg-emerald-500\/20 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+html.light .bg-amber-500\/10,
+html.light .bg-amber-500\/15 {
+  background-color: rgba(245, 158, 11, 0.12) !important;
+}
+html.light .bg-rose-500\/10,
+html.light .bg-rose-500\/15 {
+  background-color: rgba(244, 63, 94, 0.1) !important;
+}
+html.light .bg-violet-500\/15 {
+  background-color: rgba(139, 92, 246, 0.1) !important;
+}
+
+/* Form inputs in light mode */
+html.light input[type="text"],
+html.light input[type="password"],
+html.light select,
+html.light textarea {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+html.light input[type="text"]:focus,
+html.light input[type="password"]:focus,
+html.light select:focus,
+html.light textarea:focus {
+  border-color: #0891b2 !important;
+}
+
+/* Markdown prose in light mode */
+html.light .md-prose {
+  color: #334155;
+}
+html.light .md-prose h1 {
+  color: #0f172a;
+  border-bottom-color: #e2e8f0;
+}
+html.light .md-prose h2,
+html.light .md-prose h3 {
+  color: #0f172a;
+}
+html.light .md-prose code {
+  background-color: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #0e7490;
+}
+html.light .md-prose pre {
+  background-color: #f8fafc;
+  border-color: #e2e8f0;
+}
+html.light .md-prose pre code {
+  color: #0f172a;
+}
+html.light .md-prose blockquote {
+  background-color: rgba(6, 182, 212, 0.07);
+  color: #475569;
+}
+html.light .md-prose th {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+html.light .md-prose th,
+html.light .md-prose td {
+  border-color: #e2e8f0;
+}
+html.light .md-prose a {
+  color: #0891b2;
+}
+html.light .md-prose hr {
+  border-color: #e2e8f0;
+}
+
+/* Additional light-mode hover & tint coverage */
+html.light .hover\:bg-slate-900:hover,
+html.light .hover\:bg-slate-900\/50:hover,
+html.light .hover\:bg-slate-900\/70:hover,
+html.light .hover\:bg-slate-900\/80:hover {
+  background-color: #eef2f7 !important;
+}
+html.light .bg-cyan-500\/5 {
+  background-color: rgba(6, 182, 212, 0.08) !important;
+}
+html.light .bg-indigo-500\/20 {
+  background-color: rgba(99, 102, 241, 0.12) !important;
+}
