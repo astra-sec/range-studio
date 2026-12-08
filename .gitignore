@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+
+# Runtime data, logs, PIDs, downloaded datasets
+data/
+
+# Release archives
+dist/
+
+# Frontend dependencies & build output
+# Note: frontend/dist/ is excluded from git, but package.sh requires and bundles
+# pre-built frontend/dist/ assets for customer delivery.
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
