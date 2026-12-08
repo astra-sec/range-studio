@@ -55,11 +55,13 @@ export const Layout: React.FC<LayoutProps> = ({
               alt="AstralEdge Logo"
               className={`w-9 h-9 object-contain shrink-0 transition ${isLight ? "" : "brightness-125 drop-shadow-[0_0_8px_rgba(56,189,248,0.35)]"}`}
             />
-            <div className="min-w-0">
-              <div className="font-bold text-sm tracking-wide text-slate-100 truncate">
-                {t.brandTitle}
+            <div className="min-w-0 leading-tight">
+              <div className="font-bold text-sm tracking-wide text-slate-100">
+                Astral Edge
               </div>
-              <div className="text-[11px] text-cyan-400/85 truncate">{t.brandSubtitle}</div>
+              <div className="text-xs font-medium text-cyan-400/90 mt-0.5">
+                Range Studio
+              </div>
             </div>
           </div>
         </div>
