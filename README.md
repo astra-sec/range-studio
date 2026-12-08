@@ -25,11 +25,11 @@
 
 ### 2. 30 秒一键启动
 
-解压交付包后进入目录并运行 `./start.sh`：
+克隆仓库后进入目录并运行 `./start.sh`：
 
 ```bash
-tar -xzf astraledge-range-studio-<YYYYMMDD>.tar.gz
-cd astraledge-range-studio
+git clone https://github.com/astra-sec/range-studio.git
+cd range-studio
 
 # 默认后台启动（自动检测环境、创建 .venv、安装依赖并健康检查）
 ./start.sh
@@ -121,11 +121,11 @@ Before launching, ensure the host meets the following requirements:
 
 ### 2. 30-Second One-Click Start
 
-Extract the release archive and run `./start.sh`:
+Clone the repository and run `./start.sh`:
 
 ```bash
-tar -xzf astraledge-range-studio-<YYYYMMDD>.tar.gz
-cd astraledge-range-studio
+git clone https://github.com/astra-sec/range-studio.git
+cd range-studio
 
 # Start in background (auto-checks Docker/Python, creates .venv, installs deps, verifies health)
 ./start.sh
